@@ -1,0 +1,3 @@
+Zadanie:
+Napisz funkcję realizującą algorytm BFS (Przeszukiwanie w Szerokość) dla grafu nieskierowanego reprezentowanego jako lista sąsiedztwa. 
+Funkcja powinna przyjmować graf oraz węzeł początkowy, a następnie zwracać listę kolejność odwiedzania wierzchołków.

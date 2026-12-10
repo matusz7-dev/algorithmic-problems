@@ -1,0 +1,28 @@
+Zadanie: Najkrótsza droga w labiryncie
+
+Masz dany labirynt reprezentowany jako siatka (macierz) o wymiarach N x M. Każde pole w labiryncie jest albo puste (wolne), albo jest ścianą. 
+- Pole wolne oznaczamy jako 0.
+- Ścianę (pole zablokowane) oznaczamy jako 1.
+
+Twoim zadaniem jest znalezienie minimalnej liczby kroków (odwiedzonych pól), aby przejść z lewego górnego rogu (0, 0) do prawego dolnego rogu (N - 1, M - 1). 
+Z każdego pola możesz poruszać się w 4 kierunkach: w górę, w dół, w lewo oraz w prawo. Nie możesz wchodzić na pola ze ścianami (1) ani wychodzić poza granice planszy.
+
+Jeśli dotarcie do celu jest niemożliwe, zwróć -1.
+
+Wejście:
+- W pierwszej linii: dwie liczby całkowite N oraz M (1 <= N, M <= 1000) – liczba wierszy i kolumn labiryntu.
+- W kolejnych N liniach: po M liczb (0 lub 1) oddzielonych spacjami, opisujących wiersze labiryntu.
+
+Wyjście:
+- Jedna liczba całkowita – minimalna liczba kroków (liczba krawędzi na najkrótszej ścieżce) lub -1, jeśli wyjście jest nieosiągalne.
+
+Przykład:
+Wejście:
+4 4
+0 0 1 0
+1 0 1 0
+0 0 0 0
+0 1 1 0
+
+Wyjście:
+6
